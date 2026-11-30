@@ -771,7 +771,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [NGX View Builder](https://ngxviewbuilder.io/) - Drag-and-drop low-code builder to visually design entire pages, dashboards, and forms rendered natively via JSON.
 * [openapi-ng](https://github.com/AVSystem/openapi-ng) - Generate TypeScript models and Angular services from OpenAPI 3.x specs — fast, deterministic, Rust-powered.
 * [ForgeCMS](https://github.com/Andersseen/ForgeCMS) - Code-first headless CMS for Angular and Analog.js, with a reusable Angular admin and Cloudflare D1/R2 or Node/libSQL/S3 adapters.
-* [ngx-blocks-studio](https://github.com/winghei/ngx-blocks-studio) - Config-driven Angular app generator for scaffolding schema-based screens, routing, and reference-path state binding.
 
 ### Internationalization
 
@@ -867,6 +866,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-runtime-config](https://gitlab.com/nxt/public/ngx-runtime-config) - This project provides a way to load runtime configuration for an Angular application from a remote endpoint during the initialization of Angular.
 * [runtime-config-loader](https://github.com/pjlamb12/runtime-config-loader) - Angular library that provides an easy way to load a configuration JSON file for runtime configuration.
 * [worker-bridge](https://github.com/hardcopycortex461/worker-bridge/tree/master) - Bridge Angular and React to web workers with simple reactive methods and no boilerplate.
+* [ngx-blocks-studio](https://github.com/winghei/ngx-blocks-studio) - Angular library for schema-driven UI rendering, config-driven routing, and reference-path state binding.
 
 ### SEO
 

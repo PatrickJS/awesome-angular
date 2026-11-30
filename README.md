@@ -1988,6 +1988,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-toast](https://github.com/stefankuburovic/ng-toast) - A lightweight, zoneless Angular toast notification utility powered strictly by Signals and RxJS, with zero external dependencies.
 * [Kodon](https://github.com/Kokkinis99/Kodon) - Sonner-style toast notifications built on Angular Primitives.
 * [ngx-callout](https://github.com/vishaalsharmaa/ngx-callout) - Beautiful, accessible callouts for Angular.
+* [toastcraft](https://github.com/AnantDuhan/toastcraft) - Toast notifications with 15 built-in designs for JavaScript, TypeScript and Angular ([ngx-toastcraft](https://www.npmjs.com/package/ngx-toastcraft)).
 
 ### Onboarding and Product Tours
 

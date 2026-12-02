@@ -1163,6 +1163,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [exo-dash-angular](https://github.com/exouidev/exo-dash-angular) - A modern Angular and Tailwind CSS admin dashboard template.
 * [electron-angular-boilerplate](https://github.com/skelesp/electron-angular-boilerplate) - An Angular and Electron desktop app utilizing a SQLite database via TypeORM, connected by a shared, runtime-validated API.
 * [angular-starter-ui](https://github.com/JoanRoucoux/angular-starter-ui) - Angular starter for building a design system: a publishable component library (standalone, zoneless, signals) and a Storybook workshop.
+* [angular-vanguard-dashboard](https://github.com/powervrgt-cpu/angular-vanguard-dashboard) - A next-generation Angular admin dashboard designed not merely to display data, but to orchestrate it.
 
 ### Paid Templates
 

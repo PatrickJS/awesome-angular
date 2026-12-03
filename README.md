@@ -2333,6 +2333,7 @@ for the creation of web applications developed with Angular.
 * [aktion](https://github.com/asfand-dev/aktion) - A single web component that turns a compact, streaming-first DSL into a rich, interactive UI inside its shadow DOM.
 * [wolf-tui](https://github.com/OneEyed1366/wolf-tui) - Write CLI apps with your web framework — React, Vue, Angular, Solid, or Svelte.
 * [AbsoluteJS](https://absolutejs.com/) - Full-stack, type-safe platform on Bun that server-side renders Angular alongside React, Vue, Svelte, HTML, and HTMX in a single build.
+* [ngx-react-interop](https://github.com/mokeev1995/ngx-react-interop) - Use React 19 components (MUI and others) in zoneless, signal-based Angular 22+ apps.
 
 ### External Integration
 

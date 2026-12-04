@@ -1394,7 +1394,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [argus-table](https://github.com/Joessst-Dev/argus-table) - A framework-agnostic, virtualized data table web component built with Lit and TanStack.
 * [dzgrid](https://github.com/plinthworks/dzgrid) - A data grid written from scratch in TypeScript, for applications where right-to-left text, Arabic, time zones and screen readers are not an afterthought.
 * [ngx-agile-table](https://github.com/tchecheRomeo/ngx-agile-table/tree/main/projects/ngx-agile-table) - A library that has been designed to allow you to quickly display data as table in a simple and efficient way.
-* [ya-grid](https://github.com/eriky/ya-grid) - Framework-agnostic TypeScript data grid with a zero-dependency core engine, virtualized DOM renderer, and first-class Angular & React adapters.
+* [stramien](https://github.com/stramien/stramien) - Framework-agnostic TypeScript data grid with a zero-dependency core engine, virtualized DOM renderer, and first-class Angular & React adapters.
 
 ### Dates
 

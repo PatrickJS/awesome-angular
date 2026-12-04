@@ -2364,6 +2364,7 @@ for the creation of web applications developed with Angular.
 
 ### Wrappers
 
+* [angular-billboard](https://github.com/akysil/angular-billboard) - A minimal, strongly-typed, SSR-ready wrapper with dedicated releases for each Angular major version.
 * [angular-email-editor](https://github.com/unlayer/angular-email-editor) - Drag-n-drop email editor by [Unlayer](https://unlayer.com/embed) as an Angular wrapper component.
 * [angular-three](https://github.com/angular-threejs/angular-three) - Angular Renderer for [THREE.js](https://github.com/mrdoob/three.js).
 * [atlas-editor](https://github.com/sumanthnagireddi/atlas-editor) - Angular wrappers that dynamically load the React‑based Atlaskit editor and side‑navigation web components.

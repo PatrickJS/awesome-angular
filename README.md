@@ -1498,6 +1498,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Sqwig](https://sqwig.com/) - Rich text editor with spellcheck built in.
 * [angular-mrydex-editor](https://github.com/MRydex/angular-mrydex-editor) - Generic, plugin-driven rich text editor built on Tiptap for Angular 21.2+.
 * [viveEditor](https://github.com/mtvrkan/viveeditor) - A free, open-source rich text editor that drops into any website.
+* [editKit-text-editor](https://github.com/ashikurweb/editKit-text-editor) - An open-source, XSS-safe TypeScript rich text (WYSIWYG) and Markdown editor for React, Next.js, Vue 3, Nuxt, Svelte, SvelteKit, Angular, Laravel, and vanilla JavaScript.
 
 ### File Upload
 

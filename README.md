@@ -862,6 +862,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [runtime-config-loader](https://github.com/pjlamb12/runtime-config-loader) - Angular library that provides an easy way to load a configuration JSON file for runtime configuration.
 * [worker-bridge](https://github.com/hardcopycortex461/worker-bridge/tree/master) - Bridge Angular and React to web workers with simple reactive methods and no boilerplate.
 * [ngx-blocks-studio](https://github.com/winghei/ngx-blocks-studio) - Angular library for schema-driven UI rendering, config-driven routing, and reference-path state binding.
+* [ngx-interpolation](https://github.com/yassine-klilich/ngx-interpolation) - A lightweight library to interpret string interpolation expressions.
 
 ### SEO
 

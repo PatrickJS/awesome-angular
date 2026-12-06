@@ -179,6 +179,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Better-Fullstack](https://github.com/Marve10s/Better-Fullstack) - Scaffold production-ready fullstack apps in seconds. Pick your stack from 425 options — the CLI wires everything together.
 * [Firebase App Hosting adapters](https://github.com/firebase/apphosting-adapters) - Experimental addon to the [Firebase CLI](https://github.com/firebase/firebase-tools/) to add web framework support.
 * [ignite-ng](https://github.com/wilfriedtankwe/ignite-ng) - Start a new Angular 22 app with authentication, guards and a feature-based structure already in place.
+* [npm-download-trends-mcp](https://github.com/theluckystrike/npm-download-trends-mcp) - Zero-key MCP server for comparing npm package download volumes and weekly adoption trends.
 * [i18n-fixer](https://github.com/zfurkandurum/i18n-fixer) - Framework-agnostic CLI tool that finds hardcoded strings, missing i18n keys, and unused translations.
 * [js-stack](https://github.com/vipinyadav01/js-stack) - Modern CLI for scaffolding production-ready JavaScript full-stack projects, with customization and best-practice presets.
 * [ng-chrome-extension](https://github.com/larscom/ng-chrome-extension) - Easily create Angular Chrome Extensions (manifest v3).

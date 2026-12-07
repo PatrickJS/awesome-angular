@@ -2069,7 +2069,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### UI Libraries
 
 * [Syncfusion Angular UI Components](https://github.com/syncfusion/ej2-angular-ui-components) - 80+ modular, touch-friendly UI components including Data Grid, Scheduler, Gantt, Charts, Pivot Table, Rich Text Editor, and Kanban. [Syncfusion NPM packages](https://ej2.syncfusion.com/angular/documentation/npm-package).
-* [RevoList](https://github.com/revolist/revo-ui) - Stencil-powered UI components with Angular wrappers for virtual data grids, charts, Gantt, Kanban, and Scheduler. [RevoList NPM Packages](https://www.npmjs.com/org/revolist).
+* [RevoList](https://github.com/revolist) - UI libraries for data-rich applications, including RevoGrid and Revo UI, with Angular integrations. The product range includes data grids, charts, Gantt, Kanban, and Scheduler. [NPM packages](https://www.npmjs.com/org/revolist).
 * [Dev Extreme](https://js.devexpress.com/Overview/Angular/) - Feature-Complete 65+ Angular Component Suite.
 * [Zyra UI](https://zyraui.dev/) - Modern Angular component library with design tokens, signals, dark-mode-first theming, and WCAG 2.1 AA accessibility.
 * [Nebular](https://github.com/akveo/nebular) - Customizable Angular UI Library based on Eva Design System.

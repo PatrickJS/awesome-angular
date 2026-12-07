@@ -1216,7 +1216,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [hss-calendar](https://github.com/HawkerSoftwares/hss-calendar) - A premium, lightweight, and fully customizable calendar library for Angular 19+.
 * [datelane](https://github.com/devendramilmile121/datelane) - A customizable, zero-dependency Angular calendar featuring 12 views and multiple date layers.
 * [ngx-modern-calendar](https://github.com/angx-libs/ngx-modern-calendar) - A small, themeable, multi-language calendar component for Angular.
-* [RevoGrid Scheduler](https://github.com/revolist/scheduler) - Event and resource scheduling with calendar and timeline views. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/event-scheduler/introduction/).
 * [ngx-lanes](https://github.com/dmartinezzm/ngx-lanes) - Virtualized resource timeline for Angular 19+ that keeps 1,000 rows and 10,000 bars smooth, built with signals and zoneless-ready.
 
 ### Captcha
@@ -1292,8 +1291,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [silverpoint](https://github.com/ecrespo/silverpoint) - React and Angular charting components featuring a historical drafting aesthetic.
 * [systelab-charts](https://github.com/systelab/systelab-charts) - Systelab Angular Chart services.
 * [unovis](https://github.com/f5/unovis) - Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript.
-* [RevoGrid Charts](https://github.com/revolist/charts) - Interactive charts with zoom, annotations, and export. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/charts/).
-* [RevoGrid Gantt](https://github.com/revolist/gantt) - Gantt charts for project tasks, dependencies, and timelines. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/gantt/).
 * [moguchart-core](https://github.com/hiro-murakami/moguchart-core) - A lightweight yet feature-rich Gantt chart Web Component built with Lit.
 * [ngx-linear-pie](https://github.com/feature23/ngx-linear-pie) - A linear "pie" chart component for Angular Material.
 * [angular-knowledge-graph](https://github.com/F-mahmoodi/angular-knowledge-graph) - Interactive knowledge graph viewer component with force, orbit, cluster, timeline and arc layouts, search, shortest-path highlighting, themes and RTL support. No dependencies beyond Angular.
@@ -1316,12 +1313,10 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### Data Grids
 
 * [ag-grid](https://www.ag-grid.com/) - The best JavaScript Data Table for building Enterprise Applications. Supports React, Angular, Vue and Plain JavaScript.
-* [ignite-ui-angular's grid](https://www.infragistics.com/products/ignite-ui-angular/angular/components/grid/grid) - The data grid, tree grid, hierarchical grid in `Ignite UI` provide excel-style filtering, live-data, sorting, draggable row and other toolbar.
 * [sheetjs](https://docs.sheetjs.com/docs/demos/frontend/angular) - A JavaScript library for reading and writing data from spreadsheets.
 * [active-table](https://github.com/OvidijusParsiunas/active-table) - Framework agnostic table component for editable data experience.
 * [handsontable](https://handsontable.com/docs/javascript-data-grid/angular-installation/) - A popular JavaScript data grid component that brings the well-known look and feel of spreadsheets to your application.
 * [slickgrid-universal](https://github.com/ghiscoding/slickgrid-universal) - A monorepo which includes all editors, filters, extensions, and services related to framework agnostic [SlickGrid](https://github.com/6pac/SlickGrid) usage.
-* [angular-datagrid](https://github.com/revolist/angular-datagrid) - Powerful Angular Data Grid component built on top of [RevoGrid](https://github.com/revolist/revogrid).
 * [ZingGrid](https://github.com/ZingGrid/zinggrid) - A JavaScript Web Component that integrates seamlessly with [Angular](https://www.zinggrid.com/docs/integrations/js-frameworks-&-libs/angular) and many other frameworks.
 * [ngx-panemu-table](https://github.com/panemu/ngx-panemu-table) - An easy-to-use Angular table component configured primarily in TypeScript, requiring only a simple `panemu-table` tag in your HTML.
 * [GuiExpert Table](https://github.com/guiexperttable/mono/tree/main/packages/angular-table) - Framework-agnostic table library featuring seamless, built-in [Angular integration](https://gui.expert/getstarted/angular/) alongside support for other major frameworks.
@@ -1359,7 +1354,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [PivotHead](https://github.com/mindfiredigital/PivotHead) - A powerful and flexible library for creating interactive pivot tables in JavaScript/TypeScript applications.
 * [ngx-deebodata-community](https://github.com/deebodata/ngx-deebodata-community) - Open-source data grid with virtual scroll, column resizing, cell editing, tab accessibility, row selection, sorting, and filtering.
 * [Lattice Grid](https://github.com/toclocoinc/latticegrid) - A high-performance JavaScript data grid with a data router that keeps grids, charts, boards, Gantts, and KPI tiles instantly synchronized.
-* [RevoGrid Pivot](https://github.com/revolist/pivot) - Pivot tables with grouping, aggregation, subtotals, and grand totals. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/pivot/).
 * [virtua](https://github.com/inokawa/virtua) - A zero-config, fast and small virtual list, grid and masonry component for React, Vue, Solid, Svelte and Angular.
 * [ngx-bs-grid](https://github.com/BlockSurvey/bs-grid) - A zero-dependency MIT-licensed Angular data grid.
 * [argus-table](https://github.com/Joessst-Dev/argus-table) - A framework-agnostic, virtualized data table web component built with Lit and TanStack.
@@ -1742,7 +1736,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [masonry-angular](https://github.com/MeAkib/masonry-angular) - Zero-dependency masonry for Angular — signal-based, zoneless and SSR-safe.
 * [ngx-magazine](https://github.com/JoseM97/ngx-magazine) - Angular components for a 3D magazine collection gallery with a modal-based, 3D page-flipping HTML reader.
 * [fold.js](https://github.com/christophe77/fold.js) - An open-source JavaScript library that makes web apps work properly on foldable phones.
-* [RevoGrid Kanban](https://github.com/revolist/kanban) - Kanban boards for organizing work into columns and moving cards between them. Commercial, with a [30-day trial](https://rv-grid.com/trial). [Docs](https://pro.rv-grid.com/guides/kanban/).
 * [LeafThrough](https://github.com/dmtrbrl/leafthrough) - Realistic 3D page-turning magazine for the web.
 
 ### Loaders
@@ -2076,9 +2069,10 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### UI Libraries
 
+* [Syncfusion Angular UI Components](https://github.com/syncfusion/ej2-angular-ui-components) - 80+ modular, touch-friendly UI components including Data Grid, Scheduler, Gantt, Charts, Pivot Table, Rich Text Editor, and Kanban. [Syncfusion NPM packages](https://ej2.syncfusion.com/angular/documentation/npm-package).
+* [RevoList](https://github.com/revolist) - UI libraries for data-rich applications, including RevoGrid and Revo UI, with Angular integrations. The product range includes data grids, charts, Gantt, Kanban, and Scheduler. [NPM packages](https://www.npmjs.com/org/revolist).
 * [Dev Extreme](https://js.devexpress.com/Overview/Angular/) - Feature-Complete 65+ Angular Component Suite.
 * [Zyra UI](https://zyraui.dev/) - Modern Angular component library with design tokens, signals, dark-mode-first theming, and WCAG 2.1 AA accessibility.
-* [ej2-angular-ui-components](https://github.com/syncfusion/ej2-angular-ui-components) - Syncfusion Angular UI library with 70+ lightweight, responsive, modular, touch‑friendly components.
 * [Nebular](https://github.com/akveo/nebular) - Customizable Angular UI Library based on Eva Design System.
 * [NG-ZORRO](https://github.com/NG-ZORRO/ng-zorro-antd) - An enterprise-class UI components based on Ant Design and Angular.
 * [NG-ALAIN](https://github.com/ng-alain/ng-alain/) - NG-ZORRO admin panel front-end framework.
@@ -2161,7 +2155,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [tableau-ui-angular](https://github.com/serionist/tableau-ui-angular) - Tableau-style components for Angular 22: form controls, selects, a virtual table with sorting and selection, dialogs and menus, signal-based and SSR-safe.
 * [LiberaUI](https://github.com/gioelevalori/liberaui) - Accessible, zoneless-ready Angular components with a live Theme Studio that exports theme CSS and Angular code. [Documentation](https://liberaui.js.org).
 * [Kometa UI](https://github.com/InomjonIsmaylov/kometa-ui-kit) - Angular 22 UI kit of standalone, OnPush, signal-input components themed by CSS custom properties, light and dark, with no third-party UI dependency.
-* [Revo UI](https://github.com/revolist/revo-ui) - MIT-licensed UI components for building reports and dashboards in Angular, including form controls, pickers, and dialogs. [Docs](https://ui.rv-grid.com/frameworks/angular/).
 * [tectra-ng](https://github.com/kulakovskyi/tectra-ng) - Open-source Angular UI kit for consoles and admin apps.
 * [Blocks](https://github.com/filipmazev/Blocks) - A modular Angular UI library for responsive, accessible applications.
 * [ExhaustiveUI](https://github.com/e-xiste/exhaustive-ui) - MIT licensed Angular 22 component library, with every component on the Signals API; a fork of Optimus UI and PrimeNG v21.
@@ -2180,10 +2173,10 @@ for the creation of web applications developed with Angular.
 
 ### UI Libraries built on Material
 
-* [MDBootstrap](https://github.com/mdbootstrap/mdb-angular-ui-kit) - Bootstrap 5 & Angular 17 UI KIT - 700+ components, MIT license, simple installation.
 * [Angular Material](https://material.angular.dev/) - Material Design components for Angular.
+* [Ignite UI](https://github.com/IgniteUI/igniteui-angular) - Material-based UI component library with 60+ native controls including Data Grid, Pivot Grid, Tree Grid, Charts, Gauges, Calendar, and Dock Manager. [Ignite UI NPM packages](https://www.npmjs.com/package/igniteui-angular).
+* [MDBootstrap](https://github.com/mdbootstrap/mdb-angular-ui-kit) - Bootstrap 5 & Angular 17 UI KIT - 700+ components, MIT license, simple installation.
 * [Covalent](https://github.com/Teradata/covalent/) - Teradata UI Platform built on Angular Material.
-* [IgniteUI Angular](https://github.com/IgniteUI/igniteui-angular) - A complete library of Angular-native, Material-based Angular UI components with the fastest grids, charts, and more.
 * [angular-jqwidgets](https://www.jqwidgets.com/angular/) - Advanced Angular Components with Material Design.
 * [@ng-matero/extensions](https://github.com/ng-matero/extensions) - Angular Material Extensions Library.
 * [angular-material-css-vars](https://github.com/johannesjo/angular-material-css-vars) - Little library to use CSS variables with Angular Material.

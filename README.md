@@ -2014,6 +2014,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [real-router](https://github.com/greydragon888/real-router) - Data-first router for JavaScript — the most declarative router for client applications.
 * [ssgoi](https://github.com/meursyphus/ssgoi) - Animates the change between routes without taking over navigation.
 * [ngx-urlik](https://github.com/tsopeh/ngx-urlik) - Type-safe URL parameters and navigation for Angular.
+* [ng-typed-routes](https://github.com/asingh0601/ng-typed-routes) - Type-safe routing for Angular, generated from the `app.routes.ts` you already have.
 
 ### Scroll
 

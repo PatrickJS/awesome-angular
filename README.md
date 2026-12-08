@@ -2196,6 +2196,7 @@ for the creation of web applications developed with Angular.
 * [sdcorejs-angular](https://github.com/sdcorejs/sdcorejs-angular) - Reusable Angular UI for data-heavy business applications.
 * [parl](https://github.com/Trixwell/parl) - A backend-agnostic chat UI library for Angular 21+, featuring media previews, message reactions, pinned items, and swipe-to-reply.
 * [easy-mat-ui](https://github.com/chaibiredouane/easy-mat-ui) - Data tables and reusable UI components for Angular Material.
+* [AtlasNG](https://github.com/cns-iu/AtlasNG) - A suite of modular UI components, utilities, and an underlying Material design-based design system optimized to work together for Angular-based web applications.
 
 ### UI Libraries built on Tailwind CSS
 

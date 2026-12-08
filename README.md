@@ -1295,6 +1295,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-linear-pie](https://github.com/feature23/ngx-linear-pie) - A linear "pie" chart component for Angular Material.
 * [angular-knowledge-graph](https://github.com/F-mahmoodi/angular-knowledge-graph) - Interactive knowledge graph viewer component with force, orbit, cluster, timeline and arc layouts, search, shortest-path highlighting, themes and RTL support. No dependencies beyond Angular.
 * [ngx-cx-graph](https://github.com/Nigelli/ngx-cx-graph) - An interactive Angular component for exploring directed graphs with pan, zoom, search, filtering, and node details.
+* [ngx-mira-charts](https://github.com/dhutaryan/ngx-mira-charts) - Composable SVG charts built on Angular signals.
 
 ### Cookies
 

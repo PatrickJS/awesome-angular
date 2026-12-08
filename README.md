@@ -2242,6 +2242,7 @@ for the creation of web applications developed with Angular.
 * [Kirana UI](https://github.com/kirana-style/primitives) - Framework-agnostic headless components with an idiomatic Angular adapter, backed by a single core that also targets React, Vue, Svelte, Solid, and Custom Elements.
 * [ui-sdk-angular](https://github.com/efuturetoday/ui-sdk-angular) - Headless Angular directives for [ui-sdk](https://github.com/vercel-labs/ui)—bring your own markup and styles while it handles ARIA, focus, keyboard navigation, popups, and dismissal.
 * [hamur](https://github.com/productdevbook/hamur) - Headless components for React, Vue, Svelte, Angular, Solid and Web Components.
+* [soxa-ui](https://github.com/youra-h/soxa-ui) - UI components with the logic written once: a framework-agnostic core and thin adapters that render it in Vue, React, Angular, Svelte, Solid and Web Components.
 
 ### Viewers
 

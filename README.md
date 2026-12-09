@@ -1336,6 +1336,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Jspreadsheet CE](https://github.com/jspreadsheet/ce) - Open source JavaScript spreadsheet and data grid component, can be used in Angular apps when wrapped or consumed via Angular elements.
 * [TabularJS](https://github.com/jspreadsheet/tabularjs) - Lightweight JavaScript table and data grid library for advanced table features in Angular.
 * [uni-table](https://github.com/Unify-India/uni-table) - Angular data grid built on signals for zero‑lag performance, combining advanced server‑side features with a streamlined configuration API.
+* [Infinite Table](https://infinite-table.com/angular) - A virtualized data grid built as standalone components with signal inputs, with grouping, pivoting, tree data, master-detail and Excel export. Commercial license, free with a "Powered by" link.
 * [ogrid](https://github.com/alaarab/ogrid) - The lightweight, multi-framework data grid with enterprise features and zero enterprise cost.
 * [angular-datatables.net](https://github.com/Vinccool96/angular-datatables.net) - Angular plus [DataTables](https://datatables.net/).
 * [uiGrid](https://github.com/orneryd/uiGrid) - Open‑source, multi‑platform data grid with modern Angular signals, Web Components, React, and Rust.

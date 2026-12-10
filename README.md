@@ -1679,6 +1679,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Neural Icons](https://icons.neuralui.org/) - Compare outline and filled styles across 250 icon families to inspect details and copy code directly into your project.
 * [TanDD Icons](https://icons.tandd.dev/) - 1,440 stroke icons that turn into each other with spring physics.
 * [HubToolify](https://hubtoolify.com/docs/angular) - A standalone `<hti-icon>` component for Angular 17+, with server rendering and TypeScript types.
+* [Shiru Icons](https://shiru-icons.web.app/) - Tree-shakeable grouped SVG icons across 14 collections for Web/TypeScript/CSS applications.
 
 ### Images
 

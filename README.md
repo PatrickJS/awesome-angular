@@ -1826,6 +1826,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [MediaSFU-Angular](https://github.com/MediaSFU/MediaSFU-Angular) - Angular SDK for WebRTC video conferencing, webinars, livestreams, chat, screen sharing, recording, breakout rooms, whiteboards, polls, live subtitles, and translation.
 * [ngx-sync-videos](https://github.com/goodbaguette/ngx-sync-videos) - An Angular directive to simultaneously play, synchronize, and offset multiple videos.
 * [PanelWave Player](https://github.com/panelwave/player) - Open-source Angular library for rendering interactive graphic novels in the PanelWave JSON format.
+* [ngx-kito-player](https://github.com/ValereCode/kito-player-web) - Angular wrapper of [Kito Player](https://www.npmjs.com/package/kito-player-web), a fast YouTube-like video player Web Component.
 
 ### Mixed Utilities
 

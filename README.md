@@ -2162,6 +2162,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Blocks](https://github.com/filipmazev/Blocks) - A modular Angular UI library for responsive, accessible applications.
 * [ExhaustiveUI](https://github.com/e-xiste/exhaustive-ui) - MIT licensed Angular 22 component library, with every component on the Signals API; a fork of Optimus UI and PrimeNG v21.
 * [WarUI](https://github.com/jmmana/WarUI) - An open-source, completely free component suite by WarlockCode featuring grids, charts, editors, and forms for data-intensive apps.
+* [CryptoRill Angular Components](https://github.com/cryptorill/web-components/tree/main/packages/angular-components) - Standalone Angular wrappers for CryptoRill's framework-agnostic crypto market-data components.
 
 ### UI Libraries built on Bootstrap
 

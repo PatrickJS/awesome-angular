@@ -572,6 +572,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [aria-reach](https://github.com/manichandra/aria-reach) - ARIA accessibility anti-pattern analyzer for shared component libraries.
 * [rgaa-source](https://github.com/oussamaLaribi/RGAA) - Axe-core accessibility scanner mapping violations directly to source template lines. Features safe auto-fixes and French RGAA 4.1.2 audit grids.
 * [a11y-devtools](https://github.com/ngbracket/a11y-devtools) - Dev-only accessibility devtools overlay/scanner for Angular.
+* [AllyCat](https://github.com/AllyCatHQ/allycat-core) - Source-first accessibility CLI that scans Angular templates, Vue, JSX/TSX and HTML with axe-core rules without a running app, with exact line numbers and CI baselines.
 
 ### AI
 

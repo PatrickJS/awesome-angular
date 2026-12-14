@@ -714,6 +714,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngmd](https://github.com/erkamyaman/ngmd) - Angular docs starter. Drop a markdown file, get a route.
 * [FeastDocs](https://github.com/Mindfeast/feastdocs) - Docusaurus-style documentation framework built on Angular, with live Angular components inside Markdown. [FeastDocsDemo](https://feastdocs.feast-labs.com/).
 * [ng-prism](https://github.com/ng-prism/ng-prism) - A component showcase for modern Angular, without story files.
+* [neo-docs](https://github.com/ng-nomads/neo-docs) - Docs site generator for Angular libraries, with API tables, a playground and a live anatomy view of each component. [Demo](https://neodocs.ngnomads.dev/demo/).
 
 ### IDE Extensions
 

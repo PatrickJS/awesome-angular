@@ -572,6 +572,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [aria-reach](https://github.com/manichandra/aria-reach) - ARIA accessibility anti-pattern analyzer for shared component libraries.
 * [rgaa-source](https://github.com/oussamaLaribi/RGAA) - Axe-core accessibility scanner mapping violations directly to source template lines. Features safe auto-fixes and French RGAA 4.1.2 audit grids.
 * [a11y-devtools](https://github.com/ngbracket/a11y-devtools) - Dev-only accessibility devtools overlay/scanner for Angular.
+* [AllyCat](https://github.com/AllyCatHQ/allycat-core) - Source-first accessibility CLI that scans Angular templates, Vue, JSX/TSX and HTML with axe-core rules without a running app, with exact line numbers and CI baselines.
 
 ### AI
 
@@ -605,6 +606,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [glama](https://glama.ai/mcp/servers?query=angular) - Directory of MCP servers filtered for Angular-related entries.
 * [hashbrown](https://github.com/liveloveapp/hashbrown) - Framework for building joyful, AI-powered user experiences.
 * [MacroQuest](https://github.com/Soverius-AI/angular-a2ui-macroquest) - An Angular demo application showcasing CopilotKit Angular A2UI, CopilotKit chat controls, NgRx Signal Store, and a local Gemma 4 model server.
+* [mcpify](https://github.com/ng-nomads/mcpify) - MCP server for any installed Angular library, so AI assistants look up its real components, inputs and import paths.
 * [mushi-mushi](https://github.com/kensaurus/mushi-mushi) - Plain-English AI app debugger delivering in-editor diagnoses and fixes.
 * [ngAutoPilot](https://github.com/janpereira-dev/ngAutoPilot) - Agent-agnostic catalog of micro-skills for Angular, TypeScript, JavaScript, RxJS, testing, code quality, architecture, versioning, and quality governance workflows.
 * [ng-agentic-skills](https://github.com/L-X-T/ng-agentic-skills) - Agent skills for Angular development. The official companion repo for the [Agentic Engineering series](https://www.angulararchitects.io/blog/best-llms-for-angular/).
@@ -712,6 +714,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngmd](https://github.com/erkamyaman/ngmd) - Angular docs starter. Drop a markdown file, get a route.
 * [FeastDocs](https://github.com/Mindfeast/feastdocs) - Docusaurus-style documentation framework built on Angular, with live Angular components inside Markdown. [FeastDocsDemo](https://feastdocs.feast-labs.com/).
 * [ng-prism](https://github.com/ng-prism/ng-prism) - A component showcase for modern Angular, without story files.
+* [neo-docs](https://github.com/ng-nomads/neo-docs) - Docs site generator for Angular libraries, with API tables, a playground and a live anatomy view of each component. [Demo](https://neodocs.ngnomads.dev/demo/).
 
 ### IDE Extensions
 
@@ -1129,7 +1132,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [tailkit-starter-kit-angular](https://github.com/pixelcave/tailkit-starter-kit-angular) - Angular Starter Kit for using `Tailkit UI` components out of the box in your project.
 * [angular-tailwind](https://github.com/lannodev/angular-tailwind) - Angular & Tailwind CSS Admin Dashboard Starter Kit.
 * [angular-starter-kit](https://github.com/svierk/angular-starter-kit) - Angular project template with Prettier, Linter, Git-Hooks and VS Code settings.
-* [fractal-boilerplate-lua-angular](https://github.com/FRACTAL-GAME-STUDIOS/fractal_boilerplate_lua_angular) - Basic Angular & Lua - FiveM Boilerplate: A streamlined starter kit for web and in-game development with hot builds and utility scripts.
 * [angular-sample-app](https://github.com/descope-sample-apps/angular-sample-app) - A sample Angular app integrating [Descope](https://www.descope.com) with login, user dashboard, and dynamic navigation.
 * [berry-free-angular-admin-template](https://github.com/codedthemes/berry-free-angular-admin-template) - A free Angular + Bootstrap 5 admin dashboard with customizable, feature-rich pages for optimal UX.
 * [gradient-able-free-admin-template](https://github.com/codedthemes/gradient-able-free-admin-template) - Gradient able free Bootstrap, Angular, React admin template.
@@ -1165,6 +1167,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [exo-dash-angular](https://github.com/exouidev/exo-dash-angular) - A modern Angular and Tailwind CSS admin dashboard template.
 * [electron-angular-boilerplate](https://github.com/skelesp/electron-angular-boilerplate) - An Angular and Electron desktop app utilizing a SQLite database via TypeORM, connected by a shared, runtime-validated API.
 * [angular-starter-ui](https://github.com/JoanRoucoux/angular-starter-ui) - Angular starter for building a design system: a publishable component library (standalone, zoneless, signals) and a Storybook workshop.
+* [Providentia](https://github.com/rrstudioapps/providentia) - SaaS analytics admin dashboard built with Angular 22 (signals, zoneless) and Tailwind CSS 4: role-based access, ECharts, mock or HTTP API with an OpenAPI spec, live demo.
 * [Emporia](https://github.com/rrstudioapps/emporia) - E-commerce admin dashboard built with Angular 22 (signals, zoneless) and Tailwind CSS 4: orders, products and variants, inventory, customers, discounts and roles, with an OpenAPI spec and live demo.
 
 ### Paid Templates
@@ -1362,6 +1365,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [dzgrid](https://github.com/plinthworks/dzgrid) - A data grid written from scratch in TypeScript, for applications where right-to-left text, Arabic, time zones and screen readers are not an afterthought.
 * [ngx-agile-table](https://github.com/tchecheRomeo/ngx-agile-table/tree/main/projects/ngx-agile-table) - A library that has been designed to allow you to quickly display data as table in a simple and efficient way.
 * [stramien](https://github.com/stramien/stramien) - Framework-agnostic TypeScript data grid with a zero-dependency core engine, virtualized DOM renderer, and first-class Angular & React adapters.
+* [AdaptTable](https://github.com/orwa-mahmoud/adapttable) - A headless TypeScript data table for React, Angular and Vue.
 
 ### Dates
 
@@ -2161,6 +2165,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Blocks](https://github.com/filipmazev/Blocks) - A modular Angular UI library for responsive, accessible applications.
 * [ExhaustiveUI](https://github.com/e-xiste/exhaustive-ui) - MIT licensed Angular 22 component library, with every component on the Signals API; a fork of Optimus UI and PrimeNG v21.
 * [WarUI](https://github.com/jmmana/WarUI) - An open-source, completely free component suite by WarlockCode featuring grids, charts, editors, and forms for data-intensive apps.
+* [CryptoRill Angular Components](https://github.com/cryptorill/web-components/tree/main/packages/angular-components) - Standalone Angular wrappers for CryptoRill's framework-agnostic crypto market-data components.
 
 ### UI Libraries built on Bootstrap
 
@@ -2316,7 +2321,6 @@ for the creation of web applications developed with Angular.
 * [trpc](https://github.com/trpc/trpc) - Move Fast and Break Nothing. End-to-end typesafe APIs made easy.
 * [ts-essentials](https://github.com/ts-essentials/ts-essentials) - All essential TypeScript types in one place.
 * [ts-pattern](https://github.com/gvergnaud/ts-pattern) - The exhaustive Pattern Matching library for TypeScript, with smart type inference.
-* [tsconfig](https://github.com/smartrecruiters/tsconfig) - SmartRecruiters' tsconfig contains all strict rules and improves your project type-safety.
 * [typebox](https://github.com/sinclairzx81/typebox) - JSON Schema Type Builder with Static Type Resolution for TypeScript.
 * [type-challenges](https://github.com/type-challenges/type-challenges) - Collection of TypeScript type challenges with online judge.
 * [type-fest](https://github.com/sindresorhus/type-fest) - A collection of essential TypeScript types. Either add the package as a dependency or copy-paste the needed types.

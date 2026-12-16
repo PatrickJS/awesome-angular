@@ -833,6 +833,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [eslint-plugin-ng-perfectionist](https://github.com/ChrisAraneo/eslint-plugin-ng-perfectionist) - An ESLint plugin that enforces alphabetical sorting for Angular objects.
 * [shadcn-lint-angular](https://github.com/ChernyshovA/shadcn-lint-angular) - Checks Tailwind design system rules in Angular templates and suggests fixes based on your theme and component variants.
 * [stylelint-angular-inline-styles](https://github.com/artembelik/stylelint-angular-inline-styles) - This package lets Stylelint check and fix string literals in `@Component({ styles })` on top-level classes.
+* [eslint-plugin-stoic-angular](https://github.com/lacolaco/stoic-angular) - An ESLint plugin enforcing strict Angular design constraints based on *Five Lines of Code*.
 
 ### Performance
 

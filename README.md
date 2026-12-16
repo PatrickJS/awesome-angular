@@ -1963,7 +1963,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 ### PDF
 
 * [Angular Image & PDF Viewer](https://github.com/NiranjanKushwaha/imgPdfViewer_library_Angular) - A customizable library for viewing PDFs and images using Mozilla’s [pdf.js](https://github.com/mozilla/pdf.js) engine for smooth previews.
-* [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) - An Angular component for PDFJS and ViewerJS (Supports all versions of Angular).
+* [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) - A PDF viewer for Angular 16 to 22, built on Mozilla PDF.js 6, with annotations, forms, search and read-aloud.
 * [ngx-document-signer](https://github.com/YaseenAlMufti/ngx-document-signer) - A reusable package that provides a PDF form creator and PDF signer.
 * [ngx-extended-pdf-viewer](https://github.com/stephanrauh/ngx-extended-pdf-viewer) - A full-blown PDF viewer for Angular 16+.
 * [ngx-pdf-export](https://github.com/mdabdulshahed/angular-pdf) - This DOM-aware, client-side Angular library converts rendered HTML elements directly in the browser into functional PDFs with fully selectable, searchable, and copyable text.

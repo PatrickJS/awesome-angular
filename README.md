@@ -2320,6 +2320,7 @@ for the creation of web applications developed with Angular.
 * [Official TypeScript REPL](https://www.typescriptlang.org/play/)
 * [Official TypeScript GitHub repository](https://github.com/Microsoft/TypeScript)
 * [DefinitelyTyped GitHub repository](https://github.com/DefinitelyTyped/DefinitelyTyped) - The repository for high quality TypeScript type definitions.
+* [arktype](https://github.com/arktypeio/arktype) - TypeScript runtime validator with types defined using TypeScript syntax.
 * [guardz](https://github.com/thiennp/guardz) - Lightweight, zero-dependency TypeScript type guards for runtime validation with structured error handling.
 * [mutates](https://github.com/IKatsuba/mutates) - Powerful TypeScript AST mutation toolset, forked from `ng-morph`, enabling extensive project-wide transformations beyond Angular.
 * [quicktype](https://github.com/glideapps/quicktype) - Generate types and converters from JSON, Schema, and GraphQL.

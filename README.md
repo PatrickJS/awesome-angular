@@ -2312,6 +2312,7 @@ for the creation of web applications developed with Angular.
 * [rxjs-broker](https://github.com/chrisguttandin/rxjs-broker) - An RxJS message broker for WebRTC DataChannels and WebSockets.
 * [rxjs-common](https://github.com/paddls/rxjs-common) - A collection of useful RxJS operators.
 * [rxjs-course](https://github.com/angular-university/rxjs-course) - RxJS course from Angular University.
+* [stateful-observable](https://github.com/earthdmitriy/stateful-observable) - A TypeScript utility for RxJS that manages loading states, errors, and reloads directly within your stream.
 * [subscribable-things](https://github.com/chrisguttandin/subscribable-things) - A collection of reactive wrappers for various browser APIs.
 * [web-serial-rxjs](https://github.com/gurezo/web-serial-rxjs) - A TypeScript library that provides a reactive RxJS-based wrapper for the Web Serial API, enabling easy serial port communication in web applications.
 

@@ -2389,6 +2389,7 @@ for the creation of web applications developed with Angular.
 * [ng-xtend](https://github.com/dont-code/ng-xtend) - Empower your Angular applications with a flexible, scalable plugin ecosystem.
 * [ngx-opentui](https://github.com/quinnjr/ngx-opentui) - Experimental Angular renderer for OpenTUI that uses templates and signals to drive native terminal UIs.
 * [LogBrew](https://github.com/LogBrewCo/sdk/tree/main/js/logbrew-angular) - Angular providers and optional ErrorHandler capture that send errors, logs, and traces to LogBrew, which has a free plan.
+* [brewpage-data](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/packages/data) - Signals wrapper for saving and reading visitor entries (forms, polls, guestbooks) on Angular apps published on [BrewPage](https://brewpage.app), with a local preview on `localhost`.
 
 ### Wrappers
 

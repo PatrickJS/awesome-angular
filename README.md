@@ -2357,6 +2357,7 @@ for the creation of web applications developed with Angular.
 * [wolf-tui](https://github.com/OneEyed1366/wolf-tui) - Write CLI apps with your web framework — React, Vue, Angular, Solid, or Svelte.
 * [AbsoluteJS](https://absolutejs.com/) - Full-stack, type-safe platform on Bun that server-side renders Angular alongside React, Vue, Svelte, HTML, and HTMX in a single build.
 * [ngx-react-interop](https://github.com/mokeev1995/ngx-react-interop) - Use React 19 components (MUI and others) in zoneless, signal-based Angular 22+ apps.
+* [@antheo/morph](https://github.com/antheo-design/morph) - Compiler that converts React components (TypeScript, Tailwind, Radix, shadcn/ui, Framer Motion) into zero-runtime Angular components verified against `ngc` and browser diffs.
 
 ### External Integration
 

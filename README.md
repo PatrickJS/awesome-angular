@@ -2247,6 +2247,7 @@ for the creation of web applications developed with Angular.
 * [ivorie](https://github.com/Inlaylab/ivorie) - Angular UI components with the `shadcn/ui` look and behavior.
 * [Styloviz](https://styloviz.dev) - Angular + Tailwind 4 dashboard components, 108 free under MIT.
 * [Angular UI](https://github.com/growstudio-cl/angular-ui) - Signal-based Angular components with Tailwind CSS 4, copied into your project (shadcn-style) so the code is yours to change.
+* [mimi-ng](https://github.com/nuki23/mimi-ng) - Components for Angular 22 and Tailwind CSS 4 that a CLI copies into your project.
 
 ### UI Primitives
 

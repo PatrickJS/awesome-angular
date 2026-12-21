@@ -1305,6 +1305,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-cx-graph](https://github.com/Nigelli/ngx-cx-graph) - An interactive Angular component for exploring directed graphs with pan, zoom, search, filtering, and node details.
 * [ngx-mira-charts](https://github.com/dhutaryan/ngx-mira-charts) - Composable SVG charts built on Angular signals.
 * [ngx-chart-kit](https://github.com/angx-libs/ngx-chart-kit) - Accessible, signal-based Chart.js charts for Angular.
+* [ngx-vectra-charts](https://github.com/abdulrasheed-a/ngx-vectra-charts) - SVG chart library for Angular (>=17.1 <21), featuring Signals, OnPush change detection, outside-zone pointer delegation, SSR safety, WCAG AA contrast, and keyboard navigation.
 
 ### Cookies
 

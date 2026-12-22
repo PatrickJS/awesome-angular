@@ -1527,7 +1527,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [filestack](https://www.filestack.com/sdks/angular/) - Integrate powerful file uploads into Angular with a single command using the Filestack SDK to seamlessly ingest, process, and deliver files behind a unified provider call.
 * [ngx-bulk-uploader](https://github.com/suraj-26/ngx-bulk-uploader) - A schema-driven bulk Excel upload grid for Angular, built on `Handsontable`.
 * [ngx-photo-uploader](https://github.com/pablomillaquen/ngx-photo-uploader) - Standalone Angular component for uploading images via click, drag-and-drop, or camera, with built-in preview and full Reactive Forms support.
-* [PageSignal](https://www.pagesignal.studio/) - Native Angular 21 document workspace with multi-file upload, editable extracted fields, document previews, and JSON export through an application-provided backend adapter.
+* [PageSignal](https://www.pagesignal.studio/) - Native Angular 21 document workspace with multi-file upload, editable extracted fields, document previews, and JSON export through an application-provided backend adapter.F
 
 ### Forms
 
@@ -2282,6 +2282,7 @@ for the creation of web applications developed with Angular.
 * [file-preview-viewer](https://github.com/patelsumit5192/file-preview-viewer) - Universal client-side file preview library for web, React, Angular, and Vue.
 * [ooxml](https://github.com/ChristopherVR/ooxml) - A client-side TypeScript library and Angular editors to open, edit, validate, and save Office and limited Visio documents entirely in the browser.
 * [diffwise](https://github.com/pgoch/diffwise) - Side-by-side diffs of rendered HTML and plain text for Angular.
+* [file-preview](https://github.com/wh131462/file-preview) - A modern, feature-rich file preview component library with first-class support for React, Vue, and Angular.
 
 ### Visual Effects
 

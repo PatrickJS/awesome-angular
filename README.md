@@ -241,6 +241,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Capgo](https://capgo.app) - Live updates / OTA for Capacitor apps.
 * [OtaKit](https://otakit.app) - Open-source live updates / OTA for Capacitor apps, hosted or self-hosted.
 * [AngularLynx](https://github.com/Blotch-Smart-Frames/AngularLynx) - Renders Angular components to native iOS, Android, and Web UI via the [Lynx](https://lynxjs.org/) runtime by ByteDance.
+* [Rangular framework](https://github.com/bigyanchap/rangular-framework) - Write Angular, Ship React Native.
 
 ### Updating Angular
 

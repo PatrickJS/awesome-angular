@@ -1967,6 +1967,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-beacon](https://github.com/HomelessCoder/ng-beacon) - Lightweight guided-tour library for Angular 19+ with signals and zoneless-compatible rendering.
 * [ngx-guided-tour-lite](https://github.com/pantarey-io/ngx-guided-tour-lite) - A lightweight, dependency-free guided tour library for Angular.
 * [JustOneCX](https://docs.justonecx.qd.je/) - Product tours, announcements, surveys and live chat for any web app.
+* [ngx-app-tour](https://github.com/hamdiwanis/ngx-app-tour) - Spotlight any element, guide users step by step, and wait for them to act.
 
 ### PDF
 

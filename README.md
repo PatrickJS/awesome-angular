@@ -2325,6 +2325,7 @@ for the creation of web applications developed with Angular.
 * [AbsoluteJS](https://absolutejs.com/) - Full-stack, type-safe platform on Bun that server-side renders Angular alongside React, Vue, Svelte, HTML, and HTMX in a single build.
 * [ngx-react-interop](https://github.com/mokeev1995/ngx-react-interop) - Use React 19 components (MUI and others) in zoneless, signal-based Angular 22+ apps.
 * [@antheo/morph](https://github.com/antheo-design/morph) - Compiler that converts React components (TypeScript, Tailwind, Radix, shadcn/ui, Framer Motion) into zero-runtime Angular components verified against `ngc` and browser diffs.
+* [unframework](https://github.com/uxfront-com/unframework) - The compiler that speaks seven frameworks. Write your code once, then compile it to every one of them.
 
 ### External Integration
 

@@ -603,6 +603,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-testbox-agent-skill](https://github.com/kirill-kolomin/ngx-testbox-agent-skill) - AI Agent skill for the `ngx-testbox` testing package.
 * [ngx-transformers](https://github.com/qwertymuzaffar/ngx-transformers) - Run Hugging Face [Transformers.js](https://github.com/huggingface/transformers.js) models in Angular - on-device ML with a signals API.
 * [Ochre](https://github.com/ochreui/ochre) - Free, MIT-licensed Angular 22+ components for AI products (chat, agent runs, tool calls), copied into your app by a CLI. Zero dependencies, plus an MCP server for coding agents. [Documentation](https://ochreui.dev).
+* [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) - A one-line "You're chatting with an AI" notice for chatbots, in 35 languages, as a web component that works in Angular templates.
 * [point-grab](https://github.com/Nacho-Labs-LLC/point-grab) - Point at any web app element to instantly send its full context—HTML, component name, source file, and ancestors—to your AI agent via MCP.
 * [PureCode AI](https://purecode.ai/components/angular/application-ui) - Build Angular application UIs 50% faster with PureCode AI.
 * [reangular](https://github.com/AleksanderBodurri/reangular) - A coding-agent skill that converts a React library into a modern Angular library with full feature parity, automated browser validation, and a side-by-side parity review.

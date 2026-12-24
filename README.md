@@ -259,6 +259,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-ceiling](https://github.com/korolvitalii/ng-ceiling) - Estimates the highest Angular version allowed by declared package compatibility and lists upgrade blockers.
 * [ng-checkup](https://github.com/stefankuburovic/ng-checkup) - A one-minute modernization report for any Angular codebase.
 * [ng-zoneless-doctor](https://github.com/white-devil1/ng-zoneless-doctor) - Find what will break before you remove zone.js from your Angular app.
+* [Angular Support Dates](https://versiondude.net/support/angular) - Table of Angular major versions with active and LTS end dates, latest patch and days left, to plan an upgrade before a version loses security fixes.
 
 ## Angular Pulse
 

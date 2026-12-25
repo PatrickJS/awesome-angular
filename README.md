@@ -1095,6 +1095,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [schmock](https://github.com/khalic-lab/schmock) - Create callable mock APIs from OpenAPI specs or hand-crafted routes using a plugin pipeline and framework adapters.
 * [vitest-auto-spy](https://github.com/ASDAlexey/vitest-auto-spy) - A drop-in replacement for [jest-auto-spies](https://github.com/hirezio/auto-spies).
 * [@surea11y/test-matchers](https://github.com/SureA11y/test-matchers) - Fail a Jest or Vitest test when a component has accessibility violations.
+* [ngx-cva-test-suite](https://github.com/dmitry-stepanenko/ngx-cva-test-suite) - Provides an extensive suite of test cases to verify custom control behavior, built and tested for compatibility with Jest, Jasmine, and Vitest.
 
 ## Site Templates
 

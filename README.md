@@ -370,6 +370,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [TMS Outsource Angular Cheat Sheet](https://tms-outsource.com/cs/angular-cheat-sheet/) - You'll find every decorator, block, operator and CLI flag worth remembering. Searchable, filterable, copy-ready.
 * [angular-interview-flashcards-free](https://github.com/tomaszs/angular-interview-flashcards-free) - Walk into your Angular interview prepared with 100 curated questions and clear, structured answers accessible across all your devices.
 * [learn-angular](https://github.com/TheLearningHubOrg/learn-angular) - An exhaustive, production-grade masterclass from absolute zero to staff-level Angular platform architecture.
+* [ng-mastery](https://github.com/vishnu1845/ng-mastery) - Learn Angular 22 one live demo at a time. 52 topics, each lesson pairs a working demo with its exact code and an interview-ready answer.
 
 ### Exercises
 

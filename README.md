@@ -2253,6 +2253,7 @@ for the creation of web applications developed with Angular.
 * [file-preview-viewer](https://github.com/patelsumit5192/file-preview-viewer) - Universal client-side file preview library for web, React, Angular, and Vue.
 * [ooxml](https://github.com/ChristopherVR/ooxml) - A client-side TypeScript library and Angular editors to open, edit, validate, and save Office and limited Visio documents entirely in the browser.
 * [diffwise](https://github.com/pgoch/diffwise) - Side-by-side diffs of rendered HTML and plain text for Angular.
+* [file-preview](https://github.com/wh131462/file-preview) - A modern, feature-rich file preview component library with first-class support for React, Vue, and Angular.
 
 ### Visual Effects
 

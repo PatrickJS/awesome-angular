@@ -1413,6 +1413,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [angular-inport](https://github.com/ajaysinghj8/angular-inport) - Angular In-Viewport Detector.
 * [ngx-mentions](https://github.com/m1z23r/ngx-mentions) - Signals-first mentions wrapper using non-editable atomic DOM pills inside contenteditable elements.
 * [ngx-view-morph](https://github.com/UeberTimei/ngx-view-morph) - Shared-element morph transitions for Angular built on the native View Transition API.
+* [Ngx-Light-Pagination](https://github.com/argodeep/Ngx-Light-Pagination) - A lightweight, themeable pagination component for Angular, with no dependencies beyond Angular itself.
 
 ### Drag and Drop
 

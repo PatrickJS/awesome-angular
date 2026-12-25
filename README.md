@@ -508,7 +508,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ng-signal-request](https://github.com/theunal/ng-signal-request) - A signal-based HTTP layer for Angular (v22+).
 * [mutation](https://github.com/ngsignal/mutation) - An Angular low-level Signal-based primitive for mutations (POST/PUT/DELETE).
 * [ngx-offload-client](https://github.com/atharva-tribhuwane/ngx-offload-client) - Move network requests, JSON parsing and IndexedDB caching off Angular's main thread, and get the results back as Signals.
-* [Ngx-Light-Pagination](https://github.com/argodeep/Ngx-Light-Pagination) - A lightweight, themeable pagination component for Angular, with no dependencies beyond Angular itself.
 
 ### Micro Frontends
 
@@ -1440,6 +1439,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [angular-inport](https://github.com/ajaysinghj8/angular-inport) - Angular In-Viewport Detector.
 * [ngx-mentions](https://github.com/m1z23r/ngx-mentions) - Signals-first mentions wrapper using non-editable atomic DOM pills inside contenteditable elements.
 * [ngx-view-morph](https://github.com/UeberTimei/ngx-view-morph) - Shared-element morph transitions for Angular built on the native View Transition API.
+* [Ngx-Light-Pagination](https://github.com/argodeep/Ngx-Light-Pagination) - A lightweight, themeable pagination component for Angular, with no dependencies beyond Angular itself.
 
 ### Drag and Drop
 

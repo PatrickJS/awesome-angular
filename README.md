@@ -2029,6 +2029,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-virtual-grid](https://github.com/theryansmee/ngx-virtual-grid) - A responsive, virtual‑scrolling Angular grid that supports infinite loading, uses CSS Grid, automatically measures item sizes, and renders only the visible elements.
 * [ngx-cerious-scroll](https://github.com/ceriousdevtech/ngx-cerious-scroll) - Angular bindings for [Cerious Scroll](https://github.com/ceriousdevtech/cerious-scroll), a high-performance virtual scrolling implementation.
 * [ngx-virtual-dnd](https://github.com/gultyayev/ngx-virtual-dnd) - Angular drag and drop for virtual scrolling.
+* [ngx-lenis](https://github.com/amarjanovicc/ngx-lenis) - Angular adapter for [Lenis](https://github.com/darkroomengineering/lenis) smooth scroll: SSR-safe, reduced-motion aware, optional GSAP sync.
 
 ### Storage
 

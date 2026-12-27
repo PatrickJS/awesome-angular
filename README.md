@@ -859,6 +859,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Styling
 
+* [isometric](https://github.com/JaViLuMa/isometric) - Isometric CSS components built on a shared, framework-free core (a rewrite of IsometricSass).
 * [Material Theme Builder](https://www.materialthemebuilder.com/) - Real-time Angular Material theming for your app.
 * [ng-stylex](https://github.com/design4pro/ng-stylex) - Compiled atomic CSS for Angular, inspired by [StyleX](https://stylexjs.com/).
 * [ngx-angora-css](https://github.com/LynxPardelle/ngx-angora-css) - A JavaScript-based CSS framework that dynamically generates styles on page load.

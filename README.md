@@ -1798,6 +1798,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [slide.ng](https://github.com/slide-ng/slide.ng) - Presentations written in markdown, with real Angular template syntax inside.
 * [streamdown-angular](https://github.com/XurshidJurayev1/streamdown-angular) - Stream‑safe Markdown rendering for Angular, built for AI chat UIs. Angular port of [Vercel Streamdown](https://github.com/vercel/streamdown).
 * [@render-policy/angular](https://github.com/shteynu/render-policy/tree/main/packages/angular) - Renders streaming agent/LLM Markdown and HTML without `[innerHTML]` or `bypassSecurityTrustHtml`: sanitized to a fragment, image hosts allowlisted, Trusted Types-compatible.
+* [deltadown](https://github.com/himself65/deltadown) - Fast streaming Markdown for AI chat.
 
 ### Media
 

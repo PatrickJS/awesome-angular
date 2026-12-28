@@ -1157,6 +1157,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [angular-starter-ui](https://github.com/JoanRoucoux/angular-starter-ui) - Angular starter for building a design system: a publishable component library (standalone, zoneless, signals) and a Storybook workshop.
 * [Providentia](https://github.com/rrstudioapps/providentia) - SaaS analytics admin dashboard built with Angular 22 (signals, zoneless) and Tailwind CSS 4: role-based access, ECharts, mock or HTTP API with an OpenAPI spec, live demo.
 * [Emporia](https://github.com/rrstudioapps/emporia) - E-commerce admin dashboard built with Angular 22 (signals, zoneless) and Tailwind CSS 4: orders, products and variants, inventory, customers, discounts and roles, with an OpenAPI spec and live demo.
+* [create-ecommerce-app](https://github.com/graycoreio/create-ecommerce-app) - Ecommerce storefront starter generated from Daffodil. Runs on demo data, and connects to Magento or Shopify.
 
 ### Paid Templates
 

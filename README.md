@@ -752,6 +752,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [NGX View Builder](https://ngxviewbuilder.io/) - Drag-and-drop low-code builder to visually design entire pages, dashboards, and forms rendered natively via JSON.
 * [openapi-ng](https://github.com/AVSystem/openapi-ng) - Generate TypeScript models and Angular services from OpenAPI 3.x specs — fast, deterministic, Rust-powered.
 * [ForgeCMS](https://github.com/Andersseen/ForgeCMS) - Code-first headless CMS for Angular and Analog.js, with a reusable Angular admin and Cloudflare D1/R2 or Node/libSQL/S3 adapters.
+* [Confection](https://github.com/BlueRival/confection) - Generates an enterprise-grade component library from your brand and style specification, and packages it for vanilla JavaScript, Vue, React and Angular.
 
 ### Internationalization
 

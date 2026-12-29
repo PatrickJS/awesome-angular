@@ -923,6 +923,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [google-pay-button](https://github.com/google-pay/google-pay-button) - Google Pay button - React, Angular, and custom element.
 * [ngx-hyperpay](https://github.com/MagdyAbouelnasr/ngx-hyperpay) - An Angular library for easy integration of the [HyperPay](https://www.hyperpay.com/) payment gateway.
 * [ngx-mp-payments](https://github.com/JosemaCeballos/ngx-mp-payments) - Angular library for integration with [Mercado Pago](https://www.mercadopago.com.ar/).
+* [ngx-nano-pay](https://github.com/dhyabi2/ngx-nano-pay) - Standalone component that asks for a payment in [Nano (XNO)](https://docs.nano.org/) with a wallet link and QR code, and can watch a node for the confirmed payment; funds go straight to your own account.
 * [ngx-stripe](https://github.com/richnologies/ngx-stripe) - Angular bindings for StripeJS and [Stripe Elements](https://stripe.com/docs/stripe-js).
 * [ngx-supabase-stripe](https://github.com/dotted-labs/ngx-supabase-stripe) - Ready‑made Angular components for Supabase + Stripe payments/subscriptions.
 * [openreceive](https://github.com/openreceive/openreceive) - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control ([website](https://openreceive.org)).

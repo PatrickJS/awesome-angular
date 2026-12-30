@@ -62,11 +62,9 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
   * [Runtime](#runtime)
   * [SEO](#seo)
   * [Styling](#styling)
-* [Security and Authentication](#security-and-authentication)
+* [Authentication and Authorization](#authentication-and-authorization)
   * [Authentication](#authentication)
-  * [Payments](#payments)
   * [Role-Based Access Control](#role-based-access-control)
-  * [Security Best Practices](#security-best-practices)
 * [State Management](#state-management)
   * [NgRx](#ngrx)
   * [NGXS](#ngxs)
@@ -110,6 +108,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
   * [Modals](#modals)
   * [Notifications](#notifications)
   * [Onboarding and Product Tours](#onboarding-and-product-tours)
+  * [Payments](#payments)
   * [PDF](#pdf)
   * [Pipes](#pipes)
   * [Printing](#printing)
@@ -144,6 +143,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Blog](https://blog.angular.dev/)
 * [Getting Started Tutorial](https://angular.dev/tutorials/learn-angular)
 * [GitHub Repo](https://github.com/angular/angular)
+* [Security](https://angular.dev/best-practices/security)
 * [Style Guide](https://angular.dev/style-guide)
 
 ### Builders
@@ -170,6 +170,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [Official Angular CLI docs](https://angular.dev/tools/cli)
 * [Official Angular CLI GitHub repository](https://github.com/angular/angular-cli)
+* [AfterPack](https://www.afterpack.dev/) - Free JavaScript obfuscator for Angular production builds: it encodes the strings and property names that minification leaves readable, and each build produces a different program. [Angular docs](https://www.afterpack.dev/docs/frameworks/angular).
 * [@MohamedBouattour/angular-clean-architecture](https://github.com/MohamedBouattour/angular-clean-architecture) - A CLI tool that generates Clean Architecture–based, production‑ready Angular features with clear, maintainable layers.
 * [angular-cli-diff](https://github.com/cexbrayat/angular-cli-diff) - Easily upgrade your Angular CLI applications from one version to another 🚀.
 * [angular-cli-helper](https://github.com/bibangjoseph/ng-cli-helper) - A CLI tool that can initialize a full project structure with a built-in API service, authentication system, and HTTP interceptor.
@@ -336,10 +337,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 ### Books
 
-* [Packt Publishing](https://www.packtpub.com/en-us/search?query=angular&sort=best-selling)
-* [GumRoad](https://gumroad.com/software-development/web-development/javascript?tags=angular)
-* [LeanPub](https://leanpub.com/bookstore?type=all&search=angular)
-* [Manning](https://www.manning.com/)
 * [Code with Ahsan](https://www.codewithahsan.dev/books)
 * [Angular University Ebooks](https://angular-university.io/my-ebooks) - Available separately or included with a subscription.
 * [Become a ninja with Angular](https://books.ninja-squad.com/angular) - `Ninja Squad`.
@@ -363,6 +360,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 
 * [List of 100 Angular Interview questions and answers](https://github.com/sudheerj/angular-interview-questions)
 * [Angular Developer Roadmap](https://roadmap.sh/angular)
+* [HackTricks Angular Security Checklist](https://hacktricks.wiki/network-services-pentesting/pentesting-web/angular.html)
 * [Marmicode Cookbook](https://cookbook.marmicode.io/) - Ingredients & Recipes for Cooking Delicious Apps.
 * [angular-interview-questions](https://github.com/Devinterview-io/angular-interview-questions) - Angular interview questions and answers to help you prepare for your next technical interview.
 * [dotnet_angular_cli_cheatsheet](https://github.com/shashinvision/dotnet_angular_cli_cheatsheet) - A comprehensive guide for full-stack developers working with .NET and Angular.
@@ -875,7 +873,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [tokiforge](https://github.com/TokiForge/tokiforge) - Framework-agnostic design token engine for React, Vue, Angular, Svelte & vanilla JS.
 * [ukit-css](https://github.com/vcalderondev/ukit-css) - JIT utility-first CSS engine — Tailwind-style on-demand class generation for any frontend stack (React, Vue, Angular, Svelte, Next.js, Astro, plain HTML).
 
-## Security and Authentication
+## Authentication and Authorization
 
 ### Authentication
 
@@ -915,20 +913,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [witspry-auth-ng-client](https://github.com/satya-jugran/witspry-auth-ng-client) - A comprehensive Angular library for OAuth2 authentication with PKCE (Proof Key for Code Exchange) support.
 * [zitadel](https://zitadel.com/docs/examples/login/angular) - Secure authentication management for your application. Customize as you grow, with easy APIs and programmable workflows. Focus on growing, your login is in good hands.
 
-### Payments
-
-* [adyen-angular-online-payments](https://github.com/adyen-examples/adyen-angular-online-payments) - Accept payments on your Angular/Express-based website with cards, wallets, and key local payment methods.
-* [angular-plandalf](https://github.com/plandalf/angular-plandalf) - Buy button, embedded checkout and deadline timer components for [Plandalf](https://plandalf.com), with payments going to your own Stripe account.
-* [angular-spotflow-checkout](https://github.com/Spotflow-One/angular-spotflow-checkout) - The [Spotflow](https://www.spotflow.one/) Angular SDK enables users to make payments with a streamlined checkout experience.
-* [google-pay-button](https://github.com/google-pay/google-pay-button) - Google Pay button - React, Angular, and custom element.
-* [ngx-hyperpay](https://github.com/MagdyAbouelnasr/ngx-hyperpay) - An Angular library for easy integration of the [HyperPay](https://www.hyperpay.com/) payment gateway.
-* [ngx-mp-payments](https://github.com/JosemaCeballos/ngx-mp-payments) - Angular library for integration with [Mercado Pago](https://www.mercadopago.com.ar/).
-* [ngx-nano-pay](https://github.com/dhyabi2/ngx-nano-pay) - Standalone component that asks for a payment in [Nano (XNO)](https://docs.nano.org/) with a wallet link and QR code, and can watch a node for the confirmed payment; funds go straight to your own account.
-* [ngx-stripe](https://github.com/richnologies/ngx-stripe) - Angular bindings for StripeJS and [Stripe Elements](https://stripe.com/docs/stripe-js).
-* [ngx-supabase-stripe](https://github.com/dotted-labs/ngx-supabase-stripe) - Ready‑made Angular components for Supabase + Stripe payments/subscriptions.
-* [openreceive](https://github.com/openreceive/openreceive) - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control ([website](https://openreceive.org)).
-* [solidgate](https://github.com/solidgate-tech/angular-sdk) - With its Angular SDK, you can add Solidgate Payment Form.
-
 ### Role-Based Access Control
 
 * [casl-angular](https://github.com/stalniy/casl/tree/master/packages/casl-angular) - Module which integrates isomorphic permissions management library [CASL](https://github.com/stalniy/casl) with Angular.
@@ -941,20 +925,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [rulegate](https://github.com/fotbiler-lab/rulegate) - Local-first, provider-independent authorization for `.NET` and Angular.
 * [SailPoint Angular SDK](https://github.com/sailpoint-oss/angular-sdk) - Use this SDK to interface between [SailPoint](https://developer.sailpoint.com/) APIs and your Angular applications.
 * [ngx-access-rules](https://github.com/davidsarkany/ngx-access-rules) - Use the same access rule in Angular 22 components, templates and routes.
-
-### Security Best Practices
-
-* [Official Angular Security](https://angular.dev/best-practices/security) - Best Practices.
-* [AfterPack](https://www.afterpack.dev/) - Free JavaScript obfuscator for Angular production builds: it encodes the strings and property names that minification leaves readable, and each build produces a different program. [Angular docs](https://www.afterpack.dev/docs/frameworks/angular).
-* [Aikido](https://www.aikido.dev/) - Secure your code, cloud, and runtime in one central system. Find and fix vulnerabilities automatically.
-* [GitHub Code Scanning](https://docs.github.com/en/code-security/concepts/code-scanning) - Learn core concepts for GitHub's code scanning features.
-* [GitHub Skills](https://skills.github.com/) - Guided interactive tutorials for Code Security and analysis are available.
-* [HackTricks](https://book.hacktricks.xyz/network-services-pentesting/pentesting-web/angular) - Angular Security  Checklist.
-* [SafeDep](https://safedep.io/) - It continuously scans open source code for vulnerabilities and malware, helping security engineering teams proactively mitigate inherited OSS risks.
-* [Snyk](https://snyk.io/) - A developer security platform that integrates directly into development tools, workflows, and automation pipelines.
-* [Socket](https://socket.dev/) - A developer-first security platform that protects your code from both vulnerable and malicious dependencies.
-* [supply-chain-inspector](https://github.com/DenysVuika/supply-chain-inspector) - A standalone, zero-dependency Node.js script for supply chain security analysis of npm dependencies.
-* [Vulert](https://vulert.com) - Secures software by detecting vulnerabilities in open-source dependencies—without accessing your code. It supports JS, PHP, Java, Python, and more.
 
 ## State Management
 
@@ -1953,6 +1923,20 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-guided-tour-lite](https://github.com/pantarey-io/ngx-guided-tour-lite) - A lightweight, dependency-free guided tour library for Angular.
 * [JustOneCX](https://docs.justonecx.qd.je/) - Product tours, announcements, surveys and live chat for any web app.
 * [ngx-app-tour](https://github.com/hamdiwanis/ngx-app-tour) - Spotlight any element, guide users step by step, and wait for them to act.
+
+### Payments
+
+* [adyen-angular-online-payments](https://github.com/adyen-examples/adyen-angular-online-payments) - Accept payments on your Angular/Express-based website with cards, wallets, and key local payment methods.
+* [angular-plandalf](https://github.com/plandalf/angular-plandalf) - Buy button, embedded checkout and deadline timer components for [Plandalf](https://plandalf.com), with payments going to your own Stripe account.
+* [angular-spotflow-checkout](https://github.com/Spotflow-One/angular-spotflow-checkout) - The [Spotflow](https://www.spotflow.one/) Angular SDK enables users to make payments with a streamlined checkout experience.
+* [google-pay-button](https://github.com/google-pay/google-pay-button) - Google Pay button - React, Angular, and custom element.
+* [ngx-hyperpay](https://github.com/MagdyAbouelnasr/ngx-hyperpay) - An Angular library for easy integration of the [HyperPay](https://www.hyperpay.com/) payment gateway.
+* [ngx-mp-payments](https://github.com/JosemaCeballos/ngx-mp-payments) - Angular library for integration with [Mercado Pago](https://www.mercadopago.com.ar/).
+* [ngx-nano-pay](https://github.com/dhyabi2/ngx-nano-pay) - Standalone component that asks for a payment in [Nano (XNO)](https://docs.nano.org/) with a wallet link and QR code, and can watch a node for the confirmed payment; funds go straight to your own account.
+* [ngx-stripe](https://github.com/richnologies/ngx-stripe) - Angular bindings for StripeJS and [Stripe Elements](https://stripe.com/docs/stripe-js).
+* [ngx-supabase-stripe](https://github.com/dotted-labs/ngx-supabase-stripe) - Ready‑made Angular components for Supabase + Stripe payments/subscriptions.
+* [openreceive](https://github.com/openreceive/openreceive) - Accept Bitcoin payments on your website, app, or point of sale, straight into a wallet you control ([website](https://openreceive.org)).
+* [solidgate](https://github.com/solidgate-tech/angular-sdk) - With its Angular SDK, you can add Solidgate Payment Form.
 
 ### PDF
 

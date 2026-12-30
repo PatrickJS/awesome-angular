@@ -1358,6 +1358,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [stramien](https://github.com/stramien/stramien) - Framework-agnostic TypeScript data grid with a zero-dependency core engine, virtualized DOM renderer, and first-class Angular & React adapters.
 * [AdaptTable](https://github.com/orwa-mahmoud/adapttable) - A headless TypeScript data table for React, Angular and Vue.
 * [Table, Bro](https://github.com/table-bro/table-bro) - Pixel-perfect Material data tables for any framework and plain JavaScript. A Web Components table engine on top of existing UI components: Angular Material, React MUI, Solid SUID, Svelte M3, Vue Vuetify, and Bootstrap.
+* [ngTable](https://github.com/SlimNetCore/ngTable) - The Angular-native data grid for demanding business applications.
 
 ### Dates
 

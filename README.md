@@ -28,8 +28,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
   * [Community](#community)
   * [Newsletters](#newsletters)
   * [Podcasts](#podcasts)
-  * [Bluesky](#bluesky)
-  * [Angular Team on X](#angular-team-on-x)
 * [Learning Resources](#learning-resources)
   * [Blogs](#blogs)
   * [Books](#books)
@@ -291,27 +289,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Angular Air](https://angularair.com/)
 * [Angular Master Podcast](https://www.youtube.com/playlist?list=PLYJFRoKhU5SNcu5GBjIn4X3oVpy4fP1wV)
 * [Angularidades](https://podcasts.apple.com/us/podcast/angularidades/id1702444448) - In Spanish.
-
-### Bluesky
-
-* [Angular Starter Pack by @brandonroberts.dev](https://bsky.app/starter-pack/brandonroberts.dev/3l7lzgkwkqu2n)
-
-### Angular Team on X
-
-* [Minko Gechev](https://x.com/mgechev)
-* [Alan Agius](https://x.com/AlanAgius4)
-* [Matthieu Riegler](https://x.com/jean__meche)
-* [Alex Rickabaugh](https://x.com/synalx)
-* [Kristiyan Kostadinov](https://x.com/_crisbeto)
-* [Paul Gschwendtner](https://x.com/devversion)
-* [Joost Koehoorn](https://x.com/devjoost)
-* [Simona Cotin](https://x.com/simona_cotin)
-* [Jessica Janiuk](https://mastodon.social/@jessicajaniuk)
-* [Doug Parker](https://mastodon.social/@develwithoutacause@techhub.social)
-* [Emma Twersky](https://x.com/twerske)
-* [Mark Thompson](https://x.com/marktechson)
-* [Pawel Kozlowski](https://x.com/pkozlowski_os)
-* [Dylan Hunn](https://x.com/dylhunn)
 
 ## Learning Resources
 

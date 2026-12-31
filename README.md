@@ -562,7 +562,6 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Official llms-full.txt file](https://angular.dev/assets/context/llms-full.txt)
 * [a2ui](https://github.com/a2ui-project/a2ui) - Open-source generative UI framework that lets agents stream layout data rendered with native Angular components.
 * [abbi-ng-ai-image-descriptor](https://github.com/slsfi/abbi-ng-ai-image-descriptor) - Angular web app for AI-generated image descriptions. You need an OpenAI API key to use the tool.
-* [AGENT.md](https://ampcode.com/AGENT.md#tool-integration) - The universal agent configuration file.
 * [agentskit](https://github.com/AgentsKit-io/agentskit) - Composable toolkit and headless chat components for building AI agents in Angular, with streaming, tools, memory and RAG.
 * [ago-sdk](https://github.com/useago/ago-sdk) - By embedding AI agents directly into your frontend stack, AGO streams responses, triggers workflows, and interactively operates your UI.
 * [aitools.fyi](https://aitools.fyi/technology/angular) - AI Tools Built With Angular.
@@ -574,20 +573,14 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Angular TypeScript Developer](https://github.com/dimitriskl/angular-typescript-developer) - Claude Code and Codex agent for typed Angular components, signals, accessibility, and frontend tests.
 * [angular-vibe-kit](https://github.com/vuanhtung10/angular-vibe-kit) - Bootstrap a vibe coding workflow into any Angular project—complete with a `CLAUDE.md`, project docs, and Claude Code slash-commands tailored to your Angular version.
 * [aparté](https://github.com/apartejs/aparte) - AI chat UI as Web Components with an Angular wrapper: streaming Markdown, tool calls a user approves, AG-UI agents and any LLM backend.
-* [augment code](https://www.augmentcode.com/) - The first AI coding assistant built for professional software engineers and large codebases.
-* [CodingFleet](https://codingfleet.com/code-generator/angular/) - An innovative AI-powered tool that transforms your instructions into efficient Angular code.
-* [context7](https://github.com/upstash/context7) - MCP Server with up-to-date code documentation for LLMs and AI code editors.
 * [context7-widget-angular](https://github.com/DeSource-Labs/context7-widget/tree/main/packages/angular) - Embed custom-styled Angular widgets to deliver real-time Context7 documentation answers directly inside your application.
 * [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Generative UI, shared state, and human-in-the-loop workflows for React, Angular, Vue, React Native, and in Slack and Microsoft Teams.
-* [cursor.directory](https://cursor.directory/?q=angular) - The home for Cursor enthusiasts.
 * [deep-chat](https://github.com/OvidijusParsiunas/deep-chat) - Fully customizable AI chatbot component for your website.
-* [gitingest](https://gitingest.com/) - Turn any Git repository into a simple text digest of its codebase. This is useful for feeding a codebase into any LLM.
 * [glama](https://glama.ai/mcp/servers?query=angular) - Directory of MCP servers filtered for Angular-related entries.
 * [hashbrown](https://github.com/liveloveapp/hashbrown) - Framework for building joyful, AI-powered user experiences.
 * [MacroQuest](https://github.com/Soverius-AI/angular-a2ui-macroquest) - An Angular demo application showcasing CopilotKit Angular A2UI, CopilotKit chat controls, NgRx Signal Store, and a local Gemma 4 model server.
 * [@marmicode/skills](https://github.com/marmicode/skills) - A collection of AI agent skills (Angular Testing) to fix trust issues.
 * [mcpify](https://github.com/ng-nomads/mcpify) - MCP server for any installed Angular library, so AI assistants look up its real components, inputs and import paths.
-* [mushi-mushi](https://github.com/kensaurus/mushi-mushi) - Plain-English AI app debugger delivering in-editor diagnoses and fixes.
 * [ngAutoPilot](https://github.com/janpereira-dev/ngAutoPilot) - Agent-agnostic catalog of micro-skills for Angular, TypeScript, JavaScript, RxJS, testing, code quality, architecture, versioning, and quality governance workflows.
 * [ng-agentic-skills](https://github.com/L-X-T/ng-agentic-skills) - Agent skills for Angular development. The official companion repo for the [Agentic Engineering series](https://www.angulararchitects.io/blog/best-llms-for-angular/).
 * [ng-mocks-testing-skill](https://github.com/mintarasss/ng-mocks-testing-skill) - A collection of Claude Code skills for writing high-quality Angular unit tests with Jest and `ng-mocks`.
@@ -604,18 +597,12 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [Ochre](https://github.com/ochreui/ochre) - Free, MIT-licensed Angular 22+ components for AI products (chat, agent runs, tool calls), copied into your app by a CLI. Zero dependencies, plus an MCP server for coding agents. [Documentation](https://ochreui.dev).
 * [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) - A one-line "You're chatting with an AI" notice for chatbots, in 35 languages, as a web component that works in Angular templates.
 * [point-grab](https://github.com/Nacho-Labs-LLC/point-grab) - Point at any web app element to instantly send its full context—HTML, component name, source file, and ancestors—to your AI agent via MCP.
-* [PureCode AI](https://purecode.ai/components/angular/application-ui) - Build Angular application UIs 50% faster with PureCode AI.
 * [reangular](https://github.com/AleksanderBodurri/reangular) - A coding-agent skill that converts a React library into a modern Angular library with full feature parity, automated browser validation, and a side-by-side parity review.
-* [repomix](https://github.com/yamadashy/repomix) - A tool that packs your entire repository into a single, AI-friendly file.
 * [rxjs-mcp-server](https://github.com/shuji-bonji/rxjs-mcp-server) - Execute, debug, and visualize RxJS streams directly from AI assistants like Claude.
 * [senior-angular-architect](https://github.com/itsdishant/senior-angular-architect) - An expert AI skill for senior-level Angular architecture guidance.
 * [superconnect](https://github.com/bitovi/superconnect) - An AI-powered tool that scans your Figma file, explores your React or Angular repo, generates `.figma.tsx` or `.figma.ts` mappings, and publishes them back via Figma’s CLI.
 * [Threadplane](https://github.com/cacheplane/threadplane) - Angular-native agent UI framework: streaming chat, durable threads, interrupts, subagents, planning, memory, and generative UI for LangGraph and AG-UI backends.
-* [UI2CODE](https://ui2code.ai/) - UI to Code Converter in seconds with AI.
-* [visual-ai-editor](https://github.com/bruno-gs-dev/visual-ai-editor) - Edit existing HTML with AI using natural language.
 * [Workik](https://workik.com/angular-code-generator) - Free AI-Powered Angular code generator | Your Context-Driven AI Partner!
-* [Yes Chat AI](https://www.yeschat.ai/gpts-ZxX35UdX-Angular-Ninja-%F0%9F%A5%B7) - Angular Ninja - Angular Development Assistant.
-* [Zipy](https://www.zipy.ai/online-tools/ai-angular-code-generator) - AI Angular Code Generator.
 
 ### Analytics
 

@@ -2106,6 +2106,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [CryptoRill Angular Components](https://github.com/cryptorill/web-components/tree/main/packages/angular-components) - Standalone Angular wrappers for CryptoRill's framework-agnostic crypto market-data components.
 * [@ng-pi](https://ng-pi.tfe.id.vn) - Signal-first Angular 21+ UI component library built on a 4px design system with pure CSS tokens and localized geo inputs. [NPM packages](https://www.npmjs.com/org/ng-pi).
 * [Daffodil Design](https://next.daff.io/docs/design) - Open-source Angular design system with ~50 accessible, themeable components and composable behaviors for building ecommerce storefronts.
+* [Tilesmith](https://github.com/Marinos33/ngx-tilesmith) - Accessible Angular 22 component library built on the CDK and Angular Aria, with a data grid, form fields, dialogs and ready-made themes.
 
 ### UI Libraries built on Bootstrap
 

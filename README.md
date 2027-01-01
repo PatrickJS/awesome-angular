@@ -1814,7 +1814,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [grafloria](https://github.com/grafloria/grafloria) - An MIT diagram and dashboard engine for JavaScript: one headless core, native Angular, React and Vue bindings, one document format and one undo stack.
 * [ngx-signal-operators](https://github.com/wassim-k/ngx-signal-operators) - Transform Angular signals with functional operators.
 * [ngx-device-detector](https://github.com/AhsanAyaz/ngx-device-detector) - An Angular library to detect the device, OS, and browser details.
-* [rss-angular-ibs](https://github.com/rodrigossbr/rss-angular-libs) - Open-source Angular libraries monorepo and interactive playground housing [rss-audio](https://github.com/rodrigossbr/rss-angular-components/tree/master/projects/rss-audio) and [rss-state-store](https://github.com/rodrigossbr/rss-angular-components/tree/master/projects/rss-state-store).
+* [rss-angular-libs](https://github.com/rodrigossbr/rss-angular-libs) - Open-source Angular libraries monorepo and interactive playground housing [rss-audio](https://github.com/rodrigossbr/rss-angular-components/tree/master/projects/rss-audio) and [rss-state-store](https://github.com/rodrigossbr/rss-angular-components/tree/master/projects/rss-state-store).
 
 ### Modals
 

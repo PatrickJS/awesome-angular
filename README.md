@@ -1222,6 +1222,7 @@ Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fc
 * [ngx-mira-charts](https://github.com/dhutaryan/ngx-mira-charts) - Composable SVG charts built on Angular signals.
 * [ngx-chart-kit](https://github.com/angx-libs/ngx-chart-kit) - Accessible, signal-based Chart.js charts for Angular.
 * [ngx-vectra-charts](https://github.com/abdulrasheed-a/ngx-vectra-charts) - SVG chart library for Angular (>=17.1 <21), featuring Signals, OnPush change detection, outside-zone pointer delegation, SSR safety, WCAG AA contrast, and keyboard navigation.
+* [Candlespan](https://github.com/candlespan/candlespan/tree/main/packages/angular) - Angular component for live candlestick and stock charts, with indicators, drawing tools, price alerts, and saved layouts as separate modules.
 
 ### Cookies
 

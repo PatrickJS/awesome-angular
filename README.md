@@ -14,6 +14,8 @@ This is the Awesome list of the Angular framework, and it contains intriguing li
 
 Current Angular version: [![npm version](https://badge.fury.io/js/%40angular%2Fcore.svg)](https://www.npmjs.com/~angular)  
 
+You can also [search this list's GitHub repositories](https://browseawesome.com/lists/awesome-angular/) and filter them by language or last update.
+
 ## Contents
 
 * [Angular](#angular)
